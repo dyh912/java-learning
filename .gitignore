@@ -1,0 +1,16 @@
+# Maven 编译文件
+target/
+
+# Java 编译文件
+out/
+*.class
+
+# IntelliJ IDEA 配置
+.idea/
+*.iml
+
+# VS Code 本地配置
+.vscode/
+
+# 日志文件
+*.log
